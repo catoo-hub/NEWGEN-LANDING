@@ -4,6 +4,25 @@
 
 A creative team's website and order workspace. The public landing page supports Russian, English, Korean, and Japanese; customer, creator, moderator, and administrator workspaces support Russian and English.
 
+## Preview and walkthrough
+
+![English landing page running locally](docs/media/landing-en.png)
+
+Captured from this application on 3 December 2026 using its public landing content, without a database or signed-in customer. This screenshot shows the landing page, not the order workspace. The videos in `public/videos/` are creative portfolio content, not recordings of the application's workflow.
+
+For a quick local preview, run `npm ci` and `npm run dev`, then open `http://localhost:4321/en/`. The public landing page can render without PostgreSQL. To explore orders and accounts, follow the full setup below; use local Mailpit and keep payments in test mode.
+
+| Area | Start with | What to inspect |
+| --- | --- | --- |
+| Interface and localization | [Hero component](src/components/Hero.astro), [localized pages](src/pages/[lang]) | Visual hierarchy, navigation, and the public/account boundary. |
+| Order lifecycle | [Order service](src/server/services/orders.ts), [domain tests](tests/domain.test.ts) | Assignments, quote versions, delivery, and revision rules. |
+| Access and files | [Security helpers](src/server/security.ts), [file service](src/server/services/files.ts) | How access checks relate to private file delivery. |
+| Background processing | [Worker](src/server/worker.ts), [integration checks](tests/integration.ts) | Jobs and provider boundaries; running tests locally is separate from verifying real payments. |
+
+## Contribution and attribution
+
+Nikita Vakhrushev's stated contribution covers product requirements, interface design, architectural decisions, implementation review, and security/operations decisions, using AI-assisted development. This describes product and engineering responsibility, not sole authorship of every implementation detail. Creative work shown by the site retains its respective creator attribution.
+
 ## Implemented in the source
 
 - Creative-service requests, briefs, creator assignment, versioned quotes, and order conversations.
