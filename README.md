@@ -19,9 +19,11 @@ For a quick local preview, run `npm ci` and `npm run dev`, then open `http://loc
 | Access and files | [Security helpers](src/server/security.ts), [file service](src/server/services/files.ts) | How access checks relate to private file delivery. |
 | Background processing | [Worker](src/server/worker.ts), [integration checks](tests/integration.ts) | Jobs and provider boundaries; running tests locally is separate from verifying real payments. |
 
-## Contribution and attribution
+## My contribution and attribution
 
-Nikita Vakhrushev's stated contribution covers product requirements, interface design, architectural decisions, implementation review, and security/operations decisions, using AI-assisted development. This describes product and engineering responsibility, not sole authorship of every implementation detail. Creative work shown by the site retains its respective creator attribution.
+I define the product requirements, design the interface and architecture, review the implementation, and take responsibility for security and operational decisions. I actively use AI-assisted development.
+
+Creative work shown on the site belongs to its respective creators.
 
 ## Implemented in the source
 
